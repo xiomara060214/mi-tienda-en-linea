@@ -22,11 +22,7 @@
 
 
 
-    <div class="bg-black bg-opacity-50 py-20 text-white">
-      <h2 class="text-4xl font-bold mb-4">Refresca tu día con sabor y variedad</h2>
-      <p class="text-lg mb-6">Jugos y cócteles preparados al instante.</p>
-      <a href="#menu" class="bg-yellow-400 text-black px-6 py-3 rounded-lg font-semibold hover:bg-yellow-300 transition">Ver Menú</a>
-    </div>
+ 
   </section>
 
   <!-- NOSOTROS -->
