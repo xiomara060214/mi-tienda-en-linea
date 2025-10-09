@@ -21,8 +21,8 @@
   </header>
 
   <!-- HERO -->
-  <section id="inicio" class="text-center py-16 bg-cover bg-center" style="background-image: url('logo.png');">
-    ![Uploading logo.png…]()
+  <section id="inicio" class="text-center py-16 bg-cover bg-center" style="background-image: url('');">
+  
 
     <div class="bg-black bg-opacity-50 py-20 text-white">
       <h2 class="text-4xl font-bold mb-4">Refresca tu día con sabor y variedad</h2>
