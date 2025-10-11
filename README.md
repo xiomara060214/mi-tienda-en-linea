@@ -1,4 +1,4 @@
-# mi-tienda-en-linea
+ mi-tienda-en-linea
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -7,8 +7,6 @@
   <title>Coctelería & Jugos cotelio14</title>
   <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
 </head>
-
-
 <body class="bg-yellow-50 text-gray-800">
   <!-- NAVBAR -->
   <header class="bg-green-600 text-white p-4 flex justify-between items-center shadow-md">
